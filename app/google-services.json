@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "760021560513",
+    "project_id": "bantuit",
+    "storage_bucket": "bantuit.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:760021560513:android:9ef5e61c8253b5af337840",
+        "android_client_info": {
+          "package_name": "com.faizalandre.bantuit"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAhbtjbFEKuwiuD-ObOXtek_vtd_JBZrhw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
